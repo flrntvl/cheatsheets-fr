@@ -18,6 +18,7 @@ Aide-mémoire en français : raccourcis clavier et commandes du terminal.
 | 🪟 Windows | [windows/](windows/README.md) |
 | 🐧 Linux | [linux/](linux/README.md) |
 | 🐚 Terminal (bash / zsh) | [terminal/](terminal/README.md) |
+| 🦊 Firefox | [firefox/](firefox/README.md) |
 
 ### 💻 Commandes
 

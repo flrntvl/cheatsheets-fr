@@ -5,7 +5,7 @@ Merci de vouloir améliorer ces cheatsheets !
 ## Ajouter ou corriger un raccourci ou une commande
 
 1. Forkez le dépôt et créez une branche.
-2. Modifiez le `README.md` du dossier concerné (`macos/`, `windows/`, `linux/`, `terminal/`, `reseau/`).
+2. Modifiez le `README.md` du dossier concerné (`macos/`, `windows/`, `linux/`, `terminal/`, `firefox/`, `reseau/`).
 3. Avant de proposer la modification, testez-la : un raccourci sur un vrai clavier AZERTY français, une commande sur le système concerné.
 4. Ouvrez une pull request en précisant le système et sa version (ex. macOS 27, Windows 11, Ubuntu 26.04).
 
@@ -55,7 +55,7 @@ Ce dépôt suit les [Conventional Commits](https://www.conventionalcommits.org/f
 | `docs` | README, CONTRIBUTING, présentation | `docs: précise les conventions de touches` |
 | `chore` | configuration, `.gitignore`, licence | `chore: ignore les fichiers .DS_Store` |
 
-- Le **scope** est le dossier concerné : `macos`, `windows`, `linux`, `terminal`, `reseau`… Omettez-le si la modification touche tout le dépôt.
+- Le **scope** est le dossier concerné : `macos`, `windows`, `linux`, `terminal`, `firefox`, `reseau`… Omettez-le si la modification touche tout le dépôt.
 - La description commence par un verbe au présent, sans majuscule ni point final.
 
 ## Nommer les branches
